@@ -2666,5 +2666,7 @@
   "and {count} more": "и ещё {count}",
   "use project settings": "использовать настройки проекта",
   "not now": "не сейчас",
-  "Couldn't link it": "Не удалось связать"
+  "Couldn't link it": "Не удалось связать",
+  "Needs {runtime}": "Нужен {runtime}",
+  "Runs with {runtime}, which isn't installed on {name}.": "Запускается через {runtime}, но он не установлен на {name}."
 }

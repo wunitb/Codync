@@ -2666,5 +2666,7 @@
   "and {count} more": "und {count} weitere",
   "use project settings": "Projekteinstellungen verwenden",
   "not now": "nicht jetzt",
-  "Couldn't link it": "Konnte nicht verknüpft werden"
+  "Couldn't link it": "Konnte nicht verknüpft werden",
+  "Needs {runtime}": "Benötigt {runtime}",
+  "Runs with {runtime}, which isn't installed on {name}.": "Läuft mit {runtime}, das auf {name} nicht installiert ist."
 }

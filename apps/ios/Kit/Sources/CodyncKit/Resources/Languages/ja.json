@@ -2666,5 +2666,7 @@
   "and {count} more": "ほか {count} 件",
   "use project settings": "プロジェクトの設定を使う",
   "not now": "今はしない",
-  "Couldn't link it": "リンクできませんでした"
+  "Couldn't link it": "リンクできませんでした",
+  "Needs {runtime}": "{runtime} が必要",
+  "Runs with {runtime}, which isn't installed on {name}.": "{runtime} で実行しますが、{name} にインストールされていません。"
 }

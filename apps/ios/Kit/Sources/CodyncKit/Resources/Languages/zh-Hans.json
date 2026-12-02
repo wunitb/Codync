@@ -2666,5 +2666,7 @@
   "and {count} more": "及其他 {count} 项",
   "use project settings": "使用项目设置",
   "not now": "暂时不要",
-  "Couldn't link it": "无法链接"
+  "Couldn't link it": "无法链接",
+  "Needs {runtime}": "需要 {runtime}",
+  "Runs with {runtime}, which isn't installed on {name}.": "需要用 {runtime} 运行，但 {name} 上没有安装。"
 }

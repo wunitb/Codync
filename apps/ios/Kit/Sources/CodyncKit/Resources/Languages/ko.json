@@ -2666,5 +2666,7 @@
   "and {count} more": "외 {count}개",
   "use project settings": "프로젝트 설정 사용",
   "not now": "나중에",
-  "Couldn't link it": "연결하지 못했습니다"
+  "Couldn't link it": "연결하지 못했습니다",
+  "Needs {runtime}": "{runtime} 필요",
+  "Runs with {runtime}, which isn't installed on {name}.": "{runtime}(으)로 실행되지만 {name}에 설치되어 있지 않습니다."
 }
